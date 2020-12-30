@@ -2,6 +2,8 @@ Welcome to the binaryninja-m68k wiki!
 
 # Making a release
 
+This process isn't hard, but I forget how to do it.
+
 * update the code
 * commit the code
 * update `plugin.json` version to the what will be the new tag (e.g. 0.4)
